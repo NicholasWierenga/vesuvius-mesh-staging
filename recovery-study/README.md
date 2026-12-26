@@ -6,6 +6,8 @@ This [fixed replay](replay.py) uses new disposable stores and never accepts a pr
 
 ## What the native commands stored
 
+See also [the namespace control](NAMESPACE.md) and [the marked-surface experiment](../marked139/README.md). In the latter, the operator verifies the existing mark before and after adding only the missing surfaces.
+
 | Starting surfaces | Operation | Exit | Added | Problems | Active surfaces | Distinct grids |
 |---|---|---:|---:|---:|---:|---:|
 | None | Import originals, w025 first | 1 | 1 | 36 | 1 | 1 |

@@ -1,0 +1,9 @@
+case,exit,ingested,already,problems,active,unique_grids,canonical,native_derivation
+delete_then_derive,0,37,0,0,37,37,37,37
+delete_no_derivation,1,0,0,37,0,0,0,0
+folder_key_no_derivation,1,0,0,37,0,0,0,0
+staged_no_derivation,0,37,0,0,37,37,37,0
+native_exports_no_derivation,0,37,0,0,37,37,37,0
+folder_key_same_namespace,1,0,37,37,37,37,37,0
+folder_key_changed_namespace,0,37,0,0,74,37,37,37
+staged_changed_namespace,1,0,37,37,37,37,37,0

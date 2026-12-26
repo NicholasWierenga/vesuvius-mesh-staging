@@ -26,6 +26,11 @@ A full retry can hide an earlier edit. We attached 41 synthetic marks to the sur
 
 The general staging utility below works on folders. The recovery planner has a narrower scope. It covers the pinned 37-grid example and the documented Villa schema only.
 
+Two additional experiments show how to check the identity of a surface across imports.
+
+* [Keeping a marked owner](marked139/README.md) uses new disposable stores and synthetic annotations. A missing-only retry retained all 41 values on the original revision. This example accepts no user database. The ordinary planner still refuses edited surfaces.
+* [Changing the namespace](recovery-study/NAMESPACE.md) can create 74 records for 37 grids when the ID is derived again from the folder name. Reusing the original staged copies kept the original 37 identities. Preserve both the copies and their manifest.
+
 ## Quick start
 
 Use Python 3.12 in a virtual environment. From the source checkout, install the pinned dependencies.
