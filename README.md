@@ -18,6 +18,14 @@ The orange line is w025, the single surface saved before the first run failed. B
 
 > **Use a fresh destination after a failed import.** Staging checks files and prior manifests. It cannot see an object that Villa already stored under another ID. In our [retry test](NATIVE.md#retrying-a-partial-import), loading all 37 staged folders into a copy of the failed project reported zero problems but left 38 surface records for 37 distinct grids. Keep the original project and any edits intact. Use a separate clean store for the example below.
 
+### If Villa already stored one surface
+
+The [recovery planner](recovery139/README.md) identifies a retained PHerc. 139 surface by its stored geometry and source information, then prepares only the missing folders. Use a closed, independent copy. With 2,423 point collections in the test store, the planner preserved the old object and all 51 prior pending contacts, added 36 surfaces and proposed no additions on a second pass. It refuses changed or marked surfaces and ambiguous or unsupported stores. Retain the original and consult a known backup if an edit is present.
+
+A full retry can hide an earlier edit. We attached 41 synthetic marks to the surviving grid and tried the full import in a disposable copy. The marks remained on the old object. Looking up the same geometry by its new ID returned none of them. [Native reproduction, including the manual control](recovery-study/README.md) · [Planner evidence](evidence/recovery-pairs.csv) · [Surface-only case](evidence/recovery-empty.csv)
+
+The general staging utility below works on folders. The recovery planner has a narrower scope. It covers the pinned 37-grid example and the documented Villa schema only.
+
 ## Quick start
 
 Use Python 3.12 in a virtual environment. From the source checkout, install the pinned dependencies.

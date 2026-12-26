@@ -1,0 +1,2 @@
+detector,version,geometric_ties,observed_keys,comparable_keys,retained_same,switched_winners,no_longer_linked,newly_linked,ambiguous_keys,unresolved_keys,before_pending_keys,before_duplicate_keys,before_multiple_surfaces,before_unkeyed_edges,before_excluded_edges,after_pending_keys,after_duplicate_keys,after_multiple_surfaces,after_unkeyed_edges,after_excluded_edges
+point-collection-surface,1,unobservable,2446,2446,43,8,0,2395,0,0,51,0,0,0,0,2446,0,0,0,0

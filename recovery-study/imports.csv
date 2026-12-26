@@ -1,0 +1,7 @@
+case,exit,added,already_present,problems,surfaces,distinct_xyz,staged_ids,derivation_records,existing_w025_preserved
+original_partial,1,1,36,36,1,1,0,1,1
+fresh_staged,0,37,0,0,37,37,37,0,
+fresh_folder_key,0,37,0,0,37,37,37,37,
+retry_staged,0,37,0,0,38,37,37,1,1
+retry_folder_key,0,37,0,0,38,37,37,38,1
+retry_other_36,0,36,0,0,37,37,36,1,1

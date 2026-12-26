@@ -1,0 +1,5 @@
+case,original_points,refreshed_contacts,equal_clean_contacts,original_points_on_changed_grid,retained_edge_uuids,contacts_on_existing,contacts_on_staged_w025
+fresh_staged,51,2446,2446,8,,0,43
+fresh_folder_key,51,2446,2446,8,,0,43
+retry_staged,51,2446,2446,8,43,43,0
+retry_other_36,51,2446,2446,8,43,43,0
