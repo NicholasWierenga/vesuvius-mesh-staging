@@ -1,4 +1,8 @@
-# Stage PHerc. 139 surfaces for Villa
+# Stage surfaces for Villa and keep existing IDs
+
+For a **new project**, start with the PHerc. 139 example below. If the project already contains some of the requested grids, [check the import conventions](compatibility/README.md) before retrying. [The overlap planner](mesh_reuse/README.md) can prepare only the missing folders for a supported, closed project copy. The [single-surface recovery procedure](recovery139/README.md) covers a separate failed-import case.
+
+## When different surfaces share an ID
 
 All 37 numbered PHerc. 139 meshes in the [source list](source/mesh_sources139.json) use the same placeholder, `"uuid": "output_tifxyz"`, in `meta.json`. Villa can assign different surfaces the same object ID even when their folders have unique names.
 
@@ -16,7 +20,15 @@ The orange line is w025, the single surface saved before the first run failed. B
 
 [Three more meshes from PHerc. 841](FRAME841.md) · [Earlier IDs and sidecar checks](OPERATIONS.md)
 
-> **Use a fresh destination after a failed import.** Staging checks files and prior manifests. It cannot see an object that Villa already stored under another ID. In our [retry test](NATIVE.md#retrying-a-partial-import), loading all 37 staged folders into a copy of the failed project reported zero problems but left 38 surface records for 37 distinct grids. Keep the original project and any edits intact. Use a separate clean store for the example below.
+> **Use a fresh destination after a failed import.** Staging alone checks files and prior manifests. It cannot see an object that Villa already stored under another ID. In our [retry test](NATIVE.md#retrying-a-partial-import), loading all 37 staged folders into a copy of the failed project reported zero problems but left 38 surface records for 37 distinct grids. Keep the original project and any edits intact. Use a separate clean store for the example below.
+
+### If earlier batches used other IDs
+
+Two working import methods can assign different IDs to the **same grid**. In our [stable and prerelease comparison](compatibility/README.md), mixing them left six records for three PHerc. 841 grids. Removing the placeholder alone cannot tell which earlier object carries a mark.
+
+The [overlap planner](mesh_reuse/README.md) checks the existing geometry, frame, ownership and supported channels before selecting any new folders. In a prerelease test, it retained two earlier objects with 37 synthetic mark samples, added the missing third object and selected nothing on the next pass. A careful manual selection matched this result. [Four native comparisons on three scrolls](evidence/mesh-reuse.csv) include a six-of-37 case with 108 synthetic mark samples.
+
+Use this only on an independent, closed, surface-only copy from the tested command-line build. The planner requires verified prior records. It refuses a shared legacy ID, unknown frames, later edits and unsupported channels. It cannot validate a live project or the graphical interface.
 
 ### If Villa already stored one surface
 

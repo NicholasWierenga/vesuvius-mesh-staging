@@ -1,0 +1,5 @@
+volume,previous_keys,requested,retained,marked_samples,full_owners,full_distinct,keyless_owners,keyless_distinct,manual_owners,added,final_owners,final_distinct,old_revisions_preserved,remaining
+20250821151531,segment-ink,3,3,0,6,3,6,3,3,0,3,3,True,0
+20250821151531,segment-ink,3,2,37,5,3,5,3,3,1,3,3,True,0
+20250521135224,custom,2,1,0,3,2,3,2,2,1,2,2,True,0
+20250728140407,custom,37,6,108,43,37,43,37,37,31,37,37,True,0

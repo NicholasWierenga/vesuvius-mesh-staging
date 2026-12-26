@@ -1,0 +1,12 @@
+revision,schema,case,requested,derive,cli_frame,exit,added,problems,surfaces,unique_xyz,exact_exports,bound,exact_marks
+f7756c7,17,raw_turn,1,0,0,1,0,1,0,0,0,0,0
+f7756c7,17,helper_with_mark,1,0,0,0,1,0,1,1,1,0,1
+f7756c7,17,helper_no_mark,1,0,0,0,1,0,1,1,1,0,0
+f7756c7,17,explicit_metadata,1,0,0,0,1,0,1,1,1,1,1
+54e1f07,22,raw_turn,1,0,0,1,0,1,0,0,0,0,0
+54e1f07,22,helper_with_mark,1,0,0,0,1,0,1,1,1,0,1
+54e1f07,22,helper_no_mark,1,0,0,0,1,0,1,1,1,0,0
+54e1f07,22,explicit_metadata,1,0,0,0,1,0,1,1,1,1,1
+54e1f07,22,raw_turn_flags,1,1,1,0,1,0,1,1,1,1,1
+54e1f07,22,helper_with_mark_flags,1,1,1,0,1,0,1,1,1,1,1
+54e1f07,22,helper_no_mark_flags,1,1,1,0,1,0,1,1,1,1,0
