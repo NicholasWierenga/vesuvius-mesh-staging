@@ -1,0 +1,7 @@
+# Tested on CPython 3.12. The original-data fetcher uses the standard library.
+numpy==2.5.5
+tifffile==2026.12.12
+imagecodecs==2026.11.11
+pytest==9.2.0
+# Optional eight-scroll metadata comparison
+requests==2.34.2

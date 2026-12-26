@@ -1,0 +1,93 @@
+{
+  "sample": "PHerc0841",
+  "volume": "20250821151531",
+  "namespace": "212d67e5-823b-5a4f-978e-c8d42180cc89",
+  "acquisition": "20250719115350",
+  "license": {
+    "name": "CC BY-NC 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/metadata.json",
+  "catalog_sha256": "0a354596fb522753a1099151794b5b86b0090317c6813d78ebc1846549238876",
+  "total_bytes": 1814424,
+  "meshes": [
+    {
+      "root": "PHerc0841/segments/20260220213127-w00/mesh/20260220213127-on-20250821151531-9.366um.tifxyz/",
+      "xyz_signature": "04263820a7969eb6ec39bf9676044929748300b61330bdb3f7af1ea30387213f",
+      "files": {
+        "meta.json": {
+          "bytes": 282,
+          "etag": "efc1293f58c7267b6df1e66737ea886a",
+          "sha256": "cd1cb9722578a2fa2af59e3e32b0fdf1a6a9dc154d2169211e5884f9a2a43e5a"
+        },
+        "x.tif": {
+          "bytes": 201006,
+          "etag": "ab939a8c2b710ac67aae269b394bcec0",
+          "sha256": "e9ecdbe1481d9d50303cefe51d83e65dfa129f32e9921a4d28adc5b689326b9e"
+        },
+        "y.tif": {
+          "bytes": 201006,
+          "etag": "5324c7f4a59dbe57cd3548abfe802fbf",
+          "sha256": "ba2567e70adfa7a12b72448aa3b39f176a4156896085b429938e491507eff97f"
+        },
+        "z.tif": {
+          "bytes": 201006,
+          "etag": "2d395587f394747f09d59646214248ca",
+          "sha256": "14a84cadd3a2216b0a32b3d3cc3852877f17a73c3564041779b95d5496c50762"
+        }
+      }
+    },
+    {
+      "root": "PHerc0841/segments/20260220214732-auto_grown_20260220144552896/mesh/20260220214732-on-20250821151531-9.366um.tifxyz/",
+      "xyz_signature": "bdde946a06548503160115063b844779718b50ca170e020d39377fe849a8e2dd",
+      "files": {
+        "meta.json": {
+          "bytes": 292,
+          "etag": "6f4bcfe575af89a71a39854d0c22e759",
+          "sha256": "30d5863f2dac76c52ea32141f69dd4303e92324dd3de3d86c7588d9612e44e68"
+        },
+        "x.tif": {
+          "bytes": 219142,
+          "etag": "04da301b0520537887dbd653f405e9dc",
+          "sha256": "6da341cd503cc3ceaf96f6f559d7e3c7bc2ef23ddafce6fd60551fb9d070b942"
+        },
+        "y.tif": {
+          "bytes": 219142,
+          "etag": "67819b766888a2d0717f7a96c906cc6e",
+          "sha256": "44006942ed2c9529369a861c34ce2343be62d2743329ccee702a1b6db4e79d8b"
+        },
+        "z.tif": {
+          "bytes": 219142,
+          "etag": "107a614944b21f78a3f53535040be90a",
+          "sha256": "35bcd9970826808800fefe0a62db0e49f0fa4a6f04a1272ca74ef3eae845dfee"
+        }
+      }
+    },
+    {
+      "root": "PHerc0841/segments/20260221022814-auto_grown_20260220174252405/mesh/20260221022814-on-20250821151531-9.366um.tifxyz/",
+      "xyz_signature": "3a8d44d3a2b7f3a052d6e25026fa13df67374aedfe15f473831576edcc134688",
+      "files": {
+        "meta.json": {
+          "bytes": 284,
+          "etag": "e9ba2663bb26bc999bb81cdc73f4294e",
+          "sha256": "b597fd8d7b08acc38c8ef1bb78d8596fa4b2797610e0923b499932d23d6c8bc0"
+        },
+        "x.tif": {
+          "bytes": 184374,
+          "etag": "40f798f557dc177f235d1a5d0d4a7a21",
+          "sha256": "912895f58e1572f2b3ee43704e71f1b2e055af7b70f2d904168182a7e7b68e97"
+        },
+        "y.tif": {
+          "bytes": 184374,
+          "etag": "3ec8e57b538d3c2593c7af987dee7e95",
+          "sha256": "49db4ef0e1fd68b107f12b940840afddbeb367fde1bffdbce99488fd84d86df0"
+        },
+        "z.tif": {
+          "bytes": 184374,
+          "etag": "8f76218e296ef8f6e7bff6741bb6e4ca",
+          "sha256": "5fcf84a80ba590b3ab218da5aeb7780e4da8763cf45f4c9f7dee73bbfc6a1cb2"
+        }
+      }
+    }
+  ]
+}

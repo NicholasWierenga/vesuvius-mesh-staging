@@ -1,0 +1,8 @@
+scroll,volume,case,method,directories,exit_code,surfaces,distinct_xyz_grids
+PHerc0800,20250521135224,PHerc0800,original,2,1,1,2
+PHerc0800,20250521135224,PHerc0800,staged,2,0,2,2
+PHerc0814,20260521123630,PHerc0814,original,2,1,1,2
+PHerc0814,20260521123630,PHerc0814,staged,2,0,2,2
+PHerc0800,20250521135224,alias,original,2,1,1,1
+PHerc0800,20250521135224,alias,naive,2,0,2,1
+PHerc0800,20250521135224,canonical,staged,2,0,2,2

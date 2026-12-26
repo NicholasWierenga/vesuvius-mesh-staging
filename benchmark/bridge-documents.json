@@ -1,0 +1,146 @@
+[
+  {
+    "site": 0,
+    "stem": "reviewed-PHerc0139-20250728140407-x2304-y4352-z7680-83bb78e8dfea896353a3",
+    "count": 105,
+    "point_set_sha256": "83bb78e8dfea896353a33d33b7303df7574676c35609bc2fac5d295c768634b6"
+  },
+  {
+    "site": 1,
+    "stem": "reviewed-PHerc0139-20250728140407-x2432-y2560-z6272-44d41fe1e8bcbba7fddf",
+    "count": 144,
+    "point_set_sha256": "44d41fe1e8bcbba7fddfbb1df0eb5c9663b65ea5d17f93ec651dd7283928df11"
+  },
+  {
+    "site": 2,
+    "stem": "reviewed-PHerc0139-20250728140407-x2432-y2432-z6656-2d5ac3a26bc7cf94b1ff",
+    "count": 113,
+    "point_set_sha256": "2d5ac3a26bc7cf94b1ff643ffe102707c5c85bf63609d986949135f3db2c78c2"
+  },
+  {
+    "site": 3,
+    "stem": "reviewed-PHerc0139-20250728140407-x3072-y2560-z6400-9a17bde9fe6e77d0a566",
+    "count": 85,
+    "point_set_sha256": "9a17bde9fe6e77d0a5663c9e1211c057e365af3d75d46f6d9859eba0675e4ad0"
+  },
+  {
+    "site": 4,
+    "stem": "reviewed-PHerc0139-20250728140407-x2048-y3712-z3584-d417fbcfdcf8caf36b99",
+    "count": 51,
+    "point_set_sha256": "d417fbcfdcf8caf36b997133be624b056cbcaf8c043b56044bd1b21eb31e0be3"
+  },
+  {
+    "site": 5,
+    "stem": "reviewed-PHerc0139-20250728140407-x2048-y3712-z3200-ce5f0e2766d30d438769",
+    "count": 94,
+    "point_set_sha256": "ce5f0e2766d30d438769bb1871dfef74e1e330afdbdfeed343ac0790b1934c8e"
+  },
+  {
+    "site": 6,
+    "stem": "reviewed-PHerc0139-20250728140407-x1664-y3712-z3072-fad7bf1526ba07231187",
+    "count": 75,
+    "point_set_sha256": "fad7bf1526ba0723118703cdda431e473a884d6c959873543f653299a514d89d"
+  },
+  {
+    "site": 7,
+    "stem": "reviewed-PHerc0139-20250728140407-x2048-y3328-z7552-4fb56a624b8d0676b25c",
+    "count": 112,
+    "point_set_sha256": "4fb56a624b8d0676b25cead131fabaef734eb4074f5a6ea0b7f7bfaa7a1ccd58"
+  },
+  {
+    "site": 8,
+    "stem": "reviewed-PHerc0139-20250728140407-x2304-y2560-z3200-461647ec1c0c88372fbc",
+    "count": 118,
+    "point_set_sha256": "461647ec1c0c88372fbc59af531f1e25780ffa6dae4b53768f3bf2d6aa4d2a9b"
+  },
+  {
+    "site": 9,
+    "stem": "reviewed-PHerc0139-20250728140407-x2048-y3072-z6528-4871eb990dba7d2051f1",
+    "count": 128,
+    "point_set_sha256": "4871eb990dba7d2051f1f5249b673dee71b3bf25e1728899ce185612b08429c9"
+  },
+  {
+    "site": 10,
+    "stem": "reviewed-PHerc0139-20250728140407-x2048-y2688-z4224-bebe1806bca7198459fc",
+    "count": 189,
+    "point_set_sha256": "bebe1806bca7198459fc4a4e4bdf28a4ad64093045e1f09b24090a4e526f168a"
+  },
+  {
+    "site": 11,
+    "stem": "reviewed-PHerc0139-20250728140407-x1664-y3456-z2688-8a75f5f503b4cd3c1465",
+    "count": 113,
+    "point_set_sha256": "8a75f5f503b4cd3c1465744bb77eab350adf6d2895d760d14ff187ea155ba123"
+  },
+  {
+    "site": 12,
+    "stem": "reviewed-PHerc0139-20250728140407-x2432-y4480-z7168-fee95385beff53165571",
+    "count": 118,
+    "point_set_sha256": "fee95385beff53165571c9a0dc4f25f8ed0975c96881f106440d1362f79d8472"
+  },
+  {
+    "site": 13,
+    "stem": "reviewed-PHerc0139-20250728140407-x2432-y4096-z4352-f622c8621ff8549d2d63",
+    "count": 94,
+    "point_set_sha256": "f622c8621ff8549d2d638c796f4c440c33a30d78633e608458565fb15af3e5b4"
+  },
+  {
+    "site": 14,
+    "stem": "reviewed-PHerc0139-20250728140407-x2048-y4224-z5248-ceb3a0234872063ee5b0",
+    "count": 145,
+    "point_set_sha256": "ceb3a0234872063ee5b0a6ceb651c3bc71e4f3e54946afe712bd235ceeb0ec4f"
+  },
+  {
+    "site": 15,
+    "stem": "reviewed-PHerc0139-20250728140407-x4096-y3072-z7808-30834a4201a957c46e42",
+    "count": 21,
+    "point_set_sha256": "30834a4201a957c46e420ab4da208173d6c09588bb111d902a0cc636b5a0c136"
+  },
+  {
+    "site": 16,
+    "stem": "reviewed-PHerc0139-20250728140407-x3456-y4096-z5760-8eb7f5cec98db74405ad",
+    "count": 85,
+    "point_set_sha256": "8eb7f5cec98db74405adf08cde76c1ffeeef4788c842632421d476e970162f2d"
+  },
+  {
+    "site": 17,
+    "stem": "reviewed-PHerc0139-20250728140407-x2432-y4096-z5632-5bc8b02cfc60421fc816",
+    "count": 67,
+    "point_set_sha256": "5bc8b02cfc60421fc816d7a3d2d3d9e51f5af5d35cb2160307f4fb9e2cec50c2"
+  },
+  {
+    "site": 18,
+    "stem": "reviewed-PHerc0139-20250728140407-x2560-y2432-z4096-180b1da049807d676619",
+    "count": 111,
+    "point_set_sha256": "180b1da049807d676619884a5afc50bd323e5a57e446b0ff3a2e18bc934a486e"
+  },
+  {
+    "site": 19,
+    "stem": "reviewed-PHerc0139-20250728140407-x2432-y2432-z2688-2a2829d5b7b40cda7266",
+    "count": 121,
+    "point_set_sha256": "2a2829d5b7b40cda7266e24462a9aea590649b7947a5b1c2dd168108a5186f78"
+  },
+  {
+    "site": 20,
+    "stem": "reviewed-PHerc0139-20250728140407-x1536-y3200-z4096-78835813776fd01b0ebc",
+    "count": 135,
+    "point_set_sha256": "78835813776fd01b0ebc52bb7ccdd1c8d42f0ff0202540093cf6f119c97473f4"
+  },
+  {
+    "site": 21,
+    "stem": "reviewed-PHerc0139-20250728140407-x2688-y2688-z5632-3a761e3112ecda6d4275",
+    "count": 57,
+    "point_set_sha256": "3a761e3112ecda6d4275d20d8519752357903226aadf8bc827c9d43038144241"
+  },
+  {
+    "site": 22,
+    "stem": "reviewed-PHerc0139-20250728140407-x2304-y3712-z2432-617ac3d1bc804dc9400f",
+    "count": 82,
+    "point_set_sha256": "617ac3d1bc804dc9400f77f375e564f6d698a9e3a64abb63a13da8caf1058d8e"
+  },
+  {
+    "site": 23,
+    "stem": "reviewed-PHerc0139-20250728140407-x2560-y3712-z2048-c2dfce98109b7e34a8fe",
+    "count": 60,
+    "point_set_sha256": "c2dfce98109b7e34a8fe3d863128f4df239c2a7c5f53e595546b6817ce0ce360"
+  }
+]

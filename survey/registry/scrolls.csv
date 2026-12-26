@@ -1,0 +1,9 @@
+scroll,segments,roots,original_or_flattened,original_ids,normalized,mapped,output_tifxyz_mapped,out_mapped,target_frames,multiple_segments,repeated_id_frames,within_frame_excess,mapped_to_source,mapped_to_source_excess
+PHerc0211,1,3,1,1,1,1,1,0,1,0,0,0,1,0
+PHerc0306B,1,4,1,1,1,2,2,0,2,0,0,0,1,0
+PHerc0343,1,3,1,1,1,1,1,0,1,0,0,0,1,0
+PHerc0800,6,18,6,6,6,6,6,0,1,1,1,5,6,5
+PHerc0814,19,94,19,19,19,56,50,6,3,3,3,52,19,17
+PHerc0841,3,12,3,3,3,6,6,0,2,2,2,4,3,2
+PHerc1447,18,54,18,18,18,18,18,0,1,1,1,17,18,17
+PHercMAN5,1,1,1,1,0,0,0,0,0,0,0,0,0,0

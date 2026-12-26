@@ -1,0 +1,16 @@
+sample,case,result,reason,checked_xyz_files,synthetic_marks,preserved_uuids,derived_uuids,nested_histories,tampering_detected
+PHerc0800,original_pair,staged,,6,0,0,2,0,0
+PHerc0800,normalized_copy,rejected,duplicate geometry,0,0,0,0,0,0
+PHerc0800,rotate,rejected,duplicate geometry,0,0,0,0,0,0
+PHerc0800,reverse_repad,rejected,duplicate geometry,0,0,0,0,0,0
+PHerc0800,same_existing_id,rejected,UUID collision,0,0,0,0,0,0
+PHerc0800,different_existing_ids,rejected,duplicate geometry,0,0,0,0,0,0
+PHerc0800,different_marks,rejected,duplicate geometry,0,0,0,0,0,0
+PHerc0800,same_segment_new_frame,rejected,repeated source segment,0,0,0,0,0,0
+PHerc0800,new_segment_new_frame,rejected,different volume frames,0,0,0,0,0,0
+PHerc0800,metadata_frame,rejected,different volume frames,0,0,0,0,0,0
+PHerc0800,unhinted_translation_limit,staged,,6,0,0,2,0,0
+PHerc0800,mixed_ids_marks_nested,staged,,6,2,1,1,2,1
+PHerc0814,default_extra_key_refusal,rejected,UUID,0,0,0,0,0,0
+PHerc0814,negative_xy_refusal,rejected,negative x or y,0,0,0,0,0,0
+PHerc0814,reviewed_814_marks_nested,staged,,6,2,0,2,2,1
