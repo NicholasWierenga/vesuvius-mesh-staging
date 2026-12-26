@@ -1,5 +1,7 @@
 # Keep earlier surface IDs when a new batch overlaps
 
+For the specific PHerc. 841 w00 workflow with one or two full-resolution grayscale channels, see the [separate owner check](../ink_owner/README.md). This general planner still refuses such maps.
+
 Use this check when a fresh TIFXYZ batch includes grids already imported under another UUID convention. It writes **only the missing folders**, with a private map of retained owners, suppressed IDs, revisions, channels and proposed additions. No existing mesh, annotation or database is changed by the planner.
 
 On the three [PHerc. 841 grids](../FRAME841.md), importing all three again after using Kwon-compatible IDs left **six surface objects for three distinct grids**. Removing the placeholder on fresh copies had the same result. The planner kept all three earlier owners and emitted no import folder. When only the first and last were present, it selected the middle grid alone and retained 37 synthetic mark samples on the first.

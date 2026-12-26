@@ -30,6 +30,14 @@ The [overlap planner](mesh_reuse/README.md) checks the existing geometry, frame,
 
 Use this only on an independent, closed, surface-only copy from the tested command-line build. The planner requires verified prior records. It refuses a shared legacy ID, unknown frames, later edits and unsupported channels. It cannot validate a live project or the graphical interface.
 
+### If PHerc. 841 w00 already carries full-size maps
+
+Use the [separate w00 check](ink_owner/README.md) for the narrow case of one or two previously verified grayscale channels. It checks the earlier owner, revisions and decoded samples. It can warn when two proposed channel names resolve to the same stored key. It never edits the existing project.
+
+In [five trials](evidence/w00-owners.csv) with public geometry and synthetic maps, a full retry left four objects for three grids. The extra w00 object had no maps. The check and a careful manual selection both kept three objects with every original sample intact. In a separate [replacement test](evidence/w00-collision.csv), writing the original pixels back restored their values but left a different revision history.
+
+Read the [requirements](ink_owner/WORKFLOW.md) first. A known coordinate frame, the original helper outputs and independent records of the expected channels are essential. Keep unsupported data intact, including any additional maps.
+
 ### If Villa already stored one surface
 
 The [recovery planner](recovery139/README.md) identifies a retained PHerc. 139 surface by its stored geometry and source information, then prepares only the missing folders. Use a closed, independent copy. With 2,423 point collections in the test store, the planner preserved the old object and all 51 prior pending contacts, added 36 surfaces and proposed no additions on a second pass. It refuses changed or marked surfaces and ambiguous or unsupported stores. Retain the original and consult a known backup if an edit is present.

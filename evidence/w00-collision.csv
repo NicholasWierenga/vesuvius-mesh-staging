@@ -1,0 +1,4 @@
+state,object_version,same_histogram,current_pixels_match,pinned_revisions_match,planner_accepts
+before,2,True,True,True,True
+replaced,3,True,False,False,False
+restored,4,True,True,False,False

@@ -1,0 +1,6 @@
+route,profile,owner,object_version,maps,full_owners,full_distinct,duplicate_maps,manual_owners,added,planned_owners,planned_distinct,retained_bytes,same_object_revision,same_geometry_revision,remaining
+roundtrip,initial,31d4619f-0769-54cd-bd5d-712dc055b195,1,2,4,3,0,3,2,3,3,40174400,True,True,0
+roundtrip,additive,31d4619f-0769-54cd-bd5d-712dc055b195,2,1,4,3,0,3,2,3,3,20087200,True,True,0
+roundtrip,additive,31d4619f-0769-54cd-bd5d-712dc055b195,3,2,4,3,0,3,2,3,3,40174400,True,True,0
+catalog,initial,f60c5fdf-4d87-5df2-ab3f-7f71b40ce342,1,1,4,3,0,3,2,3,3,20087200,True,True,0
+catalog,additive,f60c5fdf-4d87-5df2-ab3f-7f71b40ce342,3,2,4,3,0,3,2,3,3,40174400,True,True,0
