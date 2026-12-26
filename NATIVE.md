@@ -29,7 +29,7 @@ Use the [native replay script](benchmark/native_staging.py) in the staging check
 python benchmark/native_staging.py ../originals ../native.csv
 ```
 
-For the optional point-to-surface test, first reproduce the 24-crop transfer set from the separate **CT winding bridges for PHerc. 139** source checkout with `python -m benchmark.run transfer ../cache ../results --fetch`. Then return to this checkout. The [input index](benchmark/bridge-documents.json) records each expected document stem and point payload digest. No point geometry is distributed here. The following variant also requires `vc_object_links` on PATH.
+For the optional point-to-surface test, first reproduce the 24-crop transfer set from the separate [CT winding bridges for PHerc. 139](https://github.com/NicholasWierenga/vesuvius-winding-bridges/tree/2f39f9cef415e058eeeb29ec1b8c28e213ac51a9) source checkout with `python -m benchmark.run transfer ../cache ../results --fetch`. Then return to this checkout. The [input index](benchmark/bridge-documents.json) records each expected document stem and point payload digest. No point geometry is distributed here. The following variant also requires `vc_object_links` on PATH.
 
 ```sh
 python benchmark/native_staging.py ../originals ../native-with-pairs.csv --pairs ../results
@@ -66,3 +66,12 @@ To draw the result of your own payload check, add `--table ../payloads.csv`. The
 Only the local-folder workflow is evaluated. A canonical UUID in original metadata is preserved. Registered URL-backed placeholders, existing store records and producer-side UUID overrides have different semantics. A two-folder URL test on a local HTTP server succeeded under separately registered identities. For local paths, be aware that a recursive dataset root can discover other copies nearby. Isolate the source directory when testing.
 
 The optional comparison uses surface meshes and automatic trace outputs. It contains no scan payloads, text, model weights or stored project files. See the [data credit and terms](README.md#attribution-and-prior-work). The point inputs use [SharpMeow's AFV V2 release](https://huggingface.co/datasets/SharpMeow/pherc0139-afv-fibers/tree/3c6fd38e79007a9662e7990c15a89540db8d3578), with credit to [Qualzz20’s AFV V2 model](https://huggingface.co/Qualzz20/afv_fiber_9um_v2) and [Qualzz's generator](https://github.com/Qualzz/AVF_SPLINE_GENERATOR). Derived tables follow [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+
+
+## Retrying a partial import
+
+The original folder import left one surface in the database, even though the command failed. On an isolated copy of that database, we imported all 37 staged folders under the same namespace. The command exited successfully and reported 37 ingested, zero already in the store and zero problems.
+
+The store now contained **38 active surface objects with 37 distinct XYZ payloads**. The first version of w025 had the placeholder-derived ID. The staged version had the folder-derived ID. The 51 earlier point-to-surface contacts still referenced the original object immediately after ingestion. We did not count them as contacts on the duplicate.
+
+To reproduce the distinction, use disposable copies of the two runs above. Before any relinking, compare importing the staged set into an empty surface collection with importing it into a copy of the original failed run. Count active surface records and compare the stored XYZ tiles and shapes. An ID count or a successful exit alone cannot detect this duplicate. Do not run this experiment on a working project. If a partial store contains edits, retain that store and its history.

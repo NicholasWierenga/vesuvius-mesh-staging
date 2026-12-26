@@ -16,6 +16,8 @@ The orange line is w025, the single surface saved before the first run failed. B
 
 [Three more meshes from PHerc. 841](FRAME841.md) · [Earlier IDs and sidecar checks](OPERATIONS.md)
 
+> **Use a fresh destination after a failed import.** Staging checks files and prior manifests. It cannot see an object that Villa already stored under another ID. In our [retry test](NATIVE.md#retrying-a-partial-import), loading all 37 staged folders into a copy of the failed project reported zero problems but left 38 surface records for 37 distinct grids. Keep the original project and any edits intact. Use a separate clean store for the example below.
+
 ## Quick start
 
 Use Python 3.12 in a virtual environment. From the source checkout, install the pinned dependencies.
